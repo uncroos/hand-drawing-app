@@ -1,0 +1,12 @@
+hand-drawing-app/
+├── backend/          # Python (MediaPipe + WebSocket)
+│   ├── main.py
+│   └── requirements.txt
+└── frontend/         # React (Vite)
+    ├── src/
+    │   ├── App.jsx
+    │   ├── components/
+    │   │   ├── StartScreen.jsx  + .css
+    │   │   ├── DrawingCanvas.jsx + .css
+    │   │   └── Toolbar.jsx      + .css
+    └── package.json
